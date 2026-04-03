@@ -14,3 +14,12 @@ A modern and fully responsive landing page built using **HTML, CSS, and JavaScri
 * HTML5 – Structure of the webpage
 * CSS3 – Styling and layout (Flexbox / Grid)
 * JavaScript – Interactivity and dynamic behavior
+
+📂 Project Structure
+Responsive-Landing-Page/
+│── index.html
+│── style.css
+│── script.js
+│── assets/
+│   ├── images/
+│   └── icons/
